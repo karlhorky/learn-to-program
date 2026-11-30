@@ -100,6 +100,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** learning roadmap guides with links to educational content\
 *(Fullstack, UX Design, Cyber Security, Computer Science, Blockchain, DevOps, PostgreSQL)*
 
+#### [Breakpoint: Coding Games for Beginners](https://breakpoint.games/beginners)
+**Free** directory of coding games that need little or no experience, grouped by starting point, with paid games marked\
+*(Python, JavaScript, SQL, CSS, Git, Regular Expressions, Shell)*
+
 ## Intermediate
 
 #### Khan Academy [Computer Programming](https://www.khanacademy.org/computing/computer-programming), [Computer Science](https://www.khanacademy.org/computing/computer-science)
