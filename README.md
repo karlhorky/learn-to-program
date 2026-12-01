@@ -100,6 +100,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** learning roadmap guides with links to educational content\
 *(Fullstack, UX Design, Cyber Security, Computer Science, Blockchain, DevOps, PostgreSQL)*
 
+#### [SkillBld](https://skillbld.com/)
+**Free** platform of short daily coding, data and AI courses, with skill tests and interview practice\
+*(Python, JavaScript, TypeScript, React, HTML, CSS, SQL, Docker, Git, machine learning, AI)*
+
 ## Intermediate
 
 #### Khan Academy [Computer Programming](https://www.khanacademy.org/computing/computer-programming), [Computer Science](https://www.khanacademy.org/computing/computer-science)
