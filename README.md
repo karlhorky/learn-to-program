@@ -64,6 +64,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** self paced, interactive projects to learn Git and GitHub, created and maintained by GitHub's training team\
 *(Git, GitHub)*
 
+#### [The Build Log Git guides](https://github.com/Georgefifth/journey/blob/master/guides/README.md)
+**Free** collection of 17 Git guides for beginners, covering first commits, branches, merge conflicts, undoing commits, and practice exercises\
+*(Git, GitHub)*
+
 #### [Grid Garden](https://cssgridgarden.com/)
 **Free** game that teaches the CSS grid system created by [@thomaspark](https://github.com/thomaspark)\
 *(CSS)*
