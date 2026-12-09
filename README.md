@@ -100,6 +100,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** learning roadmap guides with links to educational content\
 *(Fullstack, UX Design, Cyber Security, Computer Science, Blockchain, DevOps, PostgreSQL)*
 
+#### [Tutorials Center](https://tutorialscenter.com)
+**Free** tutorials with a live code editor on every page, no sign-up needed\
+*(HTML, CSS, JavaScript, Python, SQL, Java, C++, Go, Rust, React)*
+
 ## Intermediate
 
 #### Khan Academy [Computer Programming](https://www.khanacademy.org/computing/computer-programming), [Computer Science](https://www.khanacademy.org/computing/computer-science)
