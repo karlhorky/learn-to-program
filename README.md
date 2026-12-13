@@ -174,6 +174,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** video tutorials for web developers and designers\
 *(HTML, CSS, JavaScript, React, Svelte, Vue, Node.js, GraphQL, TypeScript, Deno, GitHub, Figma, Ruby, Drupal, Magento, Wordpress)*
  
+#### [xtraszone](https://xtraszone.com)
+**Paid** weekend-format courses for experienced developers learning a second language\
+*(Python, JavaScript, Go, Rust, TypeScript, Zig, SQL)*
+
 ## Advanced
 
 #### [MIT OpenCourseWare](https://ocw.mit.edu/search/?t=Computer%20Science)
