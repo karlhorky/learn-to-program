@@ -100,6 +100,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** learning roadmap guides with links to educational content\
 *(Fullstack, UX Design, Cyber Security, Computer Science, Blockchain, DevOps, PostgreSQL)*
 
+#### [IT Playbook](https://itplaybook.org)
+**Freemium** text courses with audio narration, quizzes and flashcards; chapter 1 of every course is free\
+*(Python, Git, Linux, SQL, APIs, Frontend, Cloud, DevOps, Docker, Kubernetes, Security)*
+
 ## Intermediate
 
 #### Khan Academy [Computer Programming](https://www.khanacademy.org/computing/computer-programming), [Computer Science](https://www.khanacademy.org/computing/computer-science)
