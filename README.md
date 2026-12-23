@@ -122,6 +122,10 @@ This list aims to be a curated set of high quality educational resources. The av
 **Free** open-source book covering TypeScript fundamentals through advanced concepts\
 *(TypeScript, JavaScript)*
 
+#### [Paired dot plots in base R](https://maestrogtm.com/linkedin-ad-format-study/r/)
+**Free** tutorial on calculating percentages and comparing groups with a paired dot plot\
+*(R, data visualization)*
+
 #### LinkedIn Learning: [Web Development](https://www.linkedin.com/learning/topics/web-development), [Web Design](https://www.linkedin.com/learning/topics/web-design)
 **Paid** platform for video courses on web development and design\
 *(HTML, CSS, JavaScript, web development, web design)*
